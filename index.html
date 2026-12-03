@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#F9F8F6">
+  <title>ROUTINE Studio — Thời Trang Tối Giản Unisex | BST Thu Đông 2026</title>
+  <meta name="description" content="ROUTINE Studio — Essential Unisex Wear. Áo thun Heavyweight Cotton 260gsm, sơ mi Linen tự nhiên, quần âu xếp ly tối giản. Freeship từ 499K, đổi size 30 ngày.">
+  <meta property="og:title" content="ROUTINE Studio — Thời Trang Tối Giản Unisex">
+  <meta property="og:description" content="Thiết kế tối giản bền vững từ Cotton 260gsm & Linen tự nhiên. Freeship đơn từ 499K, đổi size 30 ngày tại nhà.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero-editorial.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Chuyển đến danh mục sản phẩm</a>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar" role="region" aria-label="Ưu đãi nổi bật">
+    <div class="container announcement-inner">
+      <button type="button" class="announcement-btn" data-copy-voucher="ROUTINE10" aria-label="Sao chép mã giảm giá ROUTINE10">
+        <span>Freeship đơn từ 499K • Đổi size 30 ngày • Nhập mã <strong>ROUTINE10</strong> giảm 10%</span>
+        <span class="announcement-chip" aria-hidden="true">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Sao chép
+        </span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Sticky Site Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="ROUTINE Studio — Trang chủ">
+        <svg class="brand-wordmark" width="166" height="28" viewBox="0 0 166 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROUTINE STUDIO">
+          <rect x="0.75" y="4.75" width="18.5" height="18.5" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M5.5 14H14.5" stroke="#9E3B2E" stroke-width="1.5" stroke-linecap="square"/>
+          <path d="M10 9.5V18.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+          <text x="27" y="16" fill="currentColor" font-family="'Lora', Georgia, serif" font-size="14.5" font-weight="600" letter-spacing="2.4">ROUTINE</text>
+          <text x="115" y="15.5" fill="#6E6A63" font-family="'Be Vietnam Pro', sans-serif" font-size="8.5" font-weight="600" letter-spacing="2">STUDIO</text>
+          <line x1="27" y1="22.5" x2="156" y2="22.5" stroke="#E6E2DA" stroke-width="1"/>
+        </svg>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Điều hướng chính">
+        <a href="#hero" class="nav-link">Trang chủ</a>
+        <a href="#catalog" class="nav-link">Sản phẩm</a>
+        <a href="#lookbook" class="nav-link">Lookbook</a>
+        <a href="#about" class="nav-link">Về Routine</a>
+        <a href="#store" class="nav-link">Cửa hàng</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="open-search-btn" type="button" class="icon-btn" aria-label="Tìm kiếm sản phẩm" title="Tìm kiếm">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.8-3.8"/></svg>
+        </button>
+
+        <button id="open-orders-btn" type="button" class="icon-btn" aria-label="Đơn hàng của tôi" title="Đơn hàng đã đặt">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          <span id="orders-badge" class="badge" hidden>0</span>
+        </button>
+
+        <button id="open-wishlist-btn" type="button" class="icon-btn" aria-label="Sản phẩm yêu thích" title="Yêu thích">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <span id="wishlist-badge" class="badge" hidden>0</span>
+        </button>
+
+        <button id="open-cart-btn" type="button" class="icon-btn icon-btn-cart" aria-label="Mở giỏ hàng" title="Giỏ hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-btn-label">Giỏ hàng</span>
+          <span id="cart-badge" class="badge" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Editorial Section -->
+    <section id="hero" class="hero-section">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-content">
+            <p class="eyebrow">BST THU ĐÔNG 2026 • QUIET FORM</p>
+            <h1 class="hero-title">Phom dáng tĩnh lặng cho nhịp sống thường ngày.</h1>
+            <p class="hero-desc">
+              Thiết kế Unisex tối giản từ Cotton 260gsm đứng phom và Linen tự nhiên thoáng nhẹ.
+              Mặc đẹp nhiều mùa, dễ phối trong 30 giây mỗi sáng.
+            </p>
+            <div class="hero-cta-group">
+              <a href="#catalog" class="btn btn-primary">
+                Khám phá bộ sưu tập
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#lookbook" class="btn btn-secondary">Xem gợi ý phối đồ</a>
+            </div>
+
+            <div class="hero-metrics" aria-label="Điểm nổi bật bộ sưu tập">
+              <div class="metric-item">
+                <strong>260gsm</strong>
+                <span>Cotton dày dặn</span>
+              </div>
+              <div class="metric-divider" aria-hidden="true"></div>
+              <div class="metric-item">
+                <strong>S – XL</strong>
+                <span>Chuẩn phom Việt</span>
+              </div>
+              <div class="metric-divider" aria-hidden="true"></div>
+              <div class="metric-item">
+                <strong>4.9 / 5</strong>
+                <span>Khách hàng hài lòng</span>
+              </div>
+            </div>
+          </div>
+
+          <figure class="hero-media">
+            <img
+              src="assets/hero-editorial.jpg"
+              alt="Bộ sưu tập Thu Đông 2026 ROUTINE Studio"
+              loading="lazy"
+            >
+            <figcaption class="hero-caption">
+              <span>Quiet Form Look 01</span>
+              <span>Cotton 260gsm &amp; Natural Linen</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <!-- 4-Item Trust Bar -->
+        <ul class="trust-bar" aria-label="Cam kết mua sắm">
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg>
+            </span>
+            <div>
+              <strong>Freeship đơn từ 499K</strong>
+              <span>Giao nhanh nội thành 24h</span>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></svg>
+            </span>
+            <div>
+              <strong>Đổi size 30 ngày</strong>
+              <span>Hỗ trợ đổi tận nhà miễn phí</span>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <div>
+              <strong>Kiểm tra hàng COD</strong>
+              <span>Mở xem chất vải trước khi trả tiền</span>
+            </div>
+          </li>
+          <li class="trust-item">
+            <span class="trust-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+            </span>
+            <div>
+              <strong>Cotton 260gsm &amp; Linen</strong>
+              <span>Sợi tự nhiên, ít xù, bền màu</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Voucher Strip -->
+    <section id="vouchers" class="voucher-section" aria-label="Mã ưu đãi hiện có">
+      <div class="container">
+        <div class="section-head-compact">
+          <div>
+            <p class="section-kicker">ƯU ĐÃI ĐỘC QUYỀN ONLINE</p>
+            <h2 class="section-title-sm">Lưu mã giảm giá, áp dụng ngay tại giỏ hàng</h2>
+          </div>
+          <span class="section-hint">Nhấn để sao chép &amp; tự điền</span>
+        </div>
+
+        <div class="voucher-grid">
+          <article class="voucher-card">
+            <div class="voucher-body">
+              <span class="voucher-tag">Thành viên mới</span>
+              <strong class="voucher-code">ROUTINE10</strong>
+              <p class="voucher-desc">Giảm 10% tổng giá trị đơn hàng, áp dụng cho mọi sản phẩm.</p>
+            </div>
+            <div class="voucher-action">
+              <button type="button" class="btn-voucher" data-copy-voucher="ROUTINE10">
+                Sao chép
+              </button>
+            </div>
+          </article>
+
+          <article class="voucher-card">
+            <div class="voucher-body">
+              <span class="voucher-tag">Vận chuyển</span>
+              <strong class="voucher-code">FREESHIP</strong>
+              <p class="voucher-desc">Miễn phí giao hàng toàn quốc, không giới hạn giá trị đơn.</p>
+            </div>
+            <div class="voucher-action">
+              <button type="button" class="btn-voucher" data-copy-voucher="FREESHIP">
+                Sao chép
+              </button>
+            </div>
+          </article>
+
+          <article class="voucher-card voucher-card-featured">
+            <div class="voucher-body">
+              <span class="voucher-tag">Mua nhiều tiết kiệm</span>
+              <strong class="voucher-code">COMBO15</strong>
+              <p class="voucher-desc">Giảm ngay 15% khi đặt từ 2 sản phẩm bất kỳ trở lên.</p>
+            </div>
+            <div class="voucher-action">
+              <button type="button" class="btn-voucher" data-copy-voucher="COMBO15">
+                Sao chép
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section id="catalog" class="catalog-section">
+      <div class="container">
+        <div class="catalog-header">
+          <div>
+            <p class="section-kicker">DANH MỤC SẢN PHẨM</p>
+            <h2 class="section-title">Tủ đồ Essential</h2>
+          </div>
+
+          <div class="search-wrapper">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.8-3.8"/></svg>
+            <input
+              id="search-input"
+              class="search-input"
+              type="search"
+              placeholder="Tìm áo thun, sơ mi linen, quần âu..."
+              autocomplete="off"
+              aria-label="Tìm kiếm sản phẩm"
+            >
+            <button id="clear-search-btn" class="clear-search-btn" type="button" aria-label="Xóa tìm kiếm" hidden>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="category-filters" class="category-filters" role="tablist" aria-label="Lọc theo danh mục">
+          <button type="button" role="tab" aria-selected="true" class="filter-pill is-active" data-category="Tất cả">Tất cả</button>
+          <button type="button" role="tab" aria-selected="false" class="filter-pill" data-category="Áo thun">Áo thun</button>
+          <button type="button" role="tab" aria-selected="false" class="filter-pill" data-category="Sơ mi">Sơ mi</button>
+          <button type="button" role="tab" aria-selected="false" class="filter-pill" data-category="Quần âu">Quần âu</button>
+          <button type="button" role="tab" aria-selected="false" class="filter-pill" data-category="Áo khoác">Áo khoác</button>
+          <button type="button" role="tab" aria-selected="false" class="filter-pill" data-category="Phụ kiện">Phụ kiện</button>
+        </div>
+
+        <!-- Toolbar Row: Status + Count + Sort -->
+        <div class="catalog-toolbar">
+          <div id="status-filters" class="status-filters" aria-label="Lọc theo trạng thái">
+            <button type="button" class="status-chip is-active" data-status="all">Tất cả</button>
+            <button type="button" class="status-chip" data-status="Bán chạy">Bán chạy</button>
+            <button type="button" class="status-chip" data-status="Món mới">Món mới</button>
+            <button type="button" class="status-chip" data-status="in-stock">Còn hàng</button>
+          </div>
+
+          <div class="toolbar-right">
+            <span id="catalog-count" class="catalog-count">12 sản phẩm</span>
+            <label class="sort-wrap">
+              <span class="sr-only">Sắp xếp sản phẩm</span>
+              <select id="sort-select" class="sort-select" aria-label="Sắp xếp sản phẩm">
+                <option value="featured">Nổi bật nhất</option>
+                <option value="price-asc">Giá: Thấp đến Cao</option>
+                <option value="price-desc">Giá: Cao đến Thấp</option>
+                <option value="newest">Mới ra mắt</option>
+              </select>
+            </label>
+          </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="product-grid" aria-live="polite">
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-media"></div>
+            <div class="skeleton-line skeleton-line-sm"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line skeleton-line-price"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-media"></div>
+            <div class="skeleton-line skeleton-line-sm"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line skeleton-line-price"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-media"></div>
+            <div class="skeleton-line skeleton-line-sm"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line skeleton-line-price"></div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-media"></div>
+            <div class="skeleton-line skeleton-line-sm"></div>
+            <div class="skeleton-line"></div>
+            <div class="skeleton-line skeleton-line-price"></div>
+          </div>
+        </div>
+
+        <!-- Empty State -->
+        <div id="catalog-empty" class="catalog-empty" hidden>
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.8-3.8"/><path d="M8.5 11h5"/></svg>
+          <h3>Không tìm thấy sản phẩm phù hợp</h3>
+          <p>Thử đổi từ khóa khác hoặc xóa bộ lọc đang chọn để xem toàn bộ tủ đồ.</p>
+          <button id="reset-filters-btn" type="button" class="btn btn-secondary">Xem tất cả sản phẩm</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Lookbook Section -->
+    <section id="lookbook" class="lookbook-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">LOOKBOOK • SHOP THE LOOK</p>
+            <h2 class="section-title">Phối đồ tinh gọn theo từng dịp</h2>
+          </div>
+          <p class="section-lead">
+            Mỗi set đồ được phối sẵn theo tỷ lệ phom rộng vừa vặn. Xem nhanh từng món hoặc thêm trọn bộ để hưởng mã <strong>COMBO15</strong>.
+          </p>
+        </div>
+
+        <div class="lookbook-grid">
+          <!-- Look 1 -->
+          <article class="lookbook-card">
+            <div class="lookbook-media">
+              <img src="assets/lookbook-1.jpg" alt="Lookbook Minimalist Office — Áo sơ mi Linen cát và quần âu xếp ly" loading="lazy">
+              <span class="lookbook-index">LOOK 01</span>
+            </div>
+            <div class="lookbook-body">
+              <p class="lookbook-tag">Công sở hiện đại</p>
+              <h3 class="lookbook-title">Minimalist Office</h3>
+              <p class="lookbook-desc">Sơ mi Linen thoáng nhẹ màu cát phối cùng quần âu ống suông xếp ly đôi chuẩn chỉ.</p>
+              <div class="lookbook-items">
+                <button type="button" class="look-item-btn" data-quickview="RTN-04">
+                  <span>Áo Sơ Mi Linen Cát</span>
+                  <strong>459.000₫</strong>
+                </button>
+                <button type="button" class="look-item-btn" data-quickview="RTN-07">
+                  <span>Quần Âu Ống Suông Xếp Ly</span>
+                  <strong>549.000₫</strong>
+                </button>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-add-look="RTN-04,RTN-07">
+                Thêm cả set vào giỏ
+              </button>
+            </div>
+          </article>
+
+          <!-- Look 2 -->
+          <article class="lookbook-card">
+            <div class="lookbook-media">
+              <img src="assets/lookbook-2.jpg" alt="Lookbook Weekend Essential — Áo thun Boxy, quần Chino Olive và túi Tote Canvas" loading="lazy">
+              <span class="lookbook-index">LOOK 02</span>
+            </div>
+            <div class="lookbook-body">
+              <p class="lookbook-tag">Dạo phố cuối tuần</p>
+              <h3 class="lookbook-title">Weekend Essential</h3>
+              <p class="lookbook-desc">Tổ hợp thoải mái cả ngày với áo thun 260gsm trắng ngà, quần Chino olive và túi Tote 16oz.</p>
+              <div class="lookbook-items">
+                <button type="button" class="look-item-btn" data-quickview="RTN-01">
+                  <span>Áo Thun Heavyweight Boxy</span>
+                  <strong>289.000₫</strong>
+                </button>
+                <button type="button" class="look-item-btn" data-quickview="RTN-08">
+                  <span>Quần Chino Relaxed</span>
+                  <strong>499.000₫</strong>
+                </button>
+                <button type="button" class="look-item-btn" data-quickview="RTN-12">
+                  <span>Túi Tote Canvas 16oz</span>
+                  <strong>219.000₫</strong>
+                </button>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-add-look="RTN-01,RTN-08,RTN-12">
+                Thêm cả set vào giỏ
+              </button>
+            </div>
+          </article>
+
+          <!-- Look 3 -->
+          <article class="lookbook-card">
+            <div class="lookbook-media">
+              <img src="assets/lookbook-3.jpg" alt="Lookbook Layering Thu Đông — Áo khoác Overshirt Kaki Boxy và áo thun Heavyweight" loading="lazy">
+              <span class="lookbook-index">LOOK 03</span>
+            </div>
+            <div class="lookbook-body">
+              <p class="lookbook-tag">Chuyển mùa tinh tế</p>
+              <h3 class="lookbook-title">Layering Thu Đông</h3>
+              <p class="lookbook-desc">Khoác ngoài Overshirt Kaki nâu Espresso đứng phom trên nền áo thun trắng ngà gọn gàng.</p>
+              <div class="lookbook-items">
+                <button type="button" class="look-item-btn" data-quickview="RTN-10">
+                  <span>Áo Khoác Overshirt Kaki</span>
+                  <strong>689.000₫</strong>
+                </button>
+                <button type="button" class="look-item-btn" data-quickview="RTN-01">
+                  <span>Áo Thun Heavyweight Boxy</span>
+                  <strong>289.000₫</strong>
+                </button>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" data-add-look="RTN-10,RTN-01">
+                Thêm cả set vào giỏ
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Story / Bento Section -->
+    <section id="about" class="about-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">TRIẾT LÝ ROUTINE STUDIO</p>
+            <h2 class="section-title">Ít hơn, bền hơn, đúng phom hơn.</h2>
+          </div>
+          <p class="section-lead">
+            Chúng tôi không chạy theo xu hướng ngắn hạn. Mỗi mẫu thiết kế được tinh chỉnh qua nhiều lần thử phom để bạn có thể mặc bền đẹp qua nhiều năm.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-wide bento-editorial">
+            <span class="bento-label">01 / TRIẾT LÝ THIẾT KẾ</span>
+            <h3>Ít hơn, bền hơn — tủ đồ xoay vòng quanh 12 thiết kế cốt lõi.</h3>
+            <p>
+              Thay vì ngập tràn lựa chọn khó phối, ROUTINE Studio tập trung vào bảng màu trung tính ấm (trắng ngà, cát, olive trầm, xám than, nâu espresso) để mọi chiếc áo đều ghép cặp ăn ý với mọi chiếc quần trong tủ của bạn.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <span class="bento-label">02 / CHẤT LIỆU TỰ NHIÊN</span>
+            <h3>260gsm Cotton &amp; Linen dệt thoáng</h3>
+            <p>
+              Vải Cotton sợi chải kỹ dày dặn giữ cổ áo không bai nhão sau 50+ lần giặt; dòng Linen tự nhiên xử lý wash mềm giảm nhăn, phù hợp khí hậu nhiệt đới Việt Nam.
+            </p>
+            <dl class="spec-list">
+              <div><dt>Định lượng áo thun</dt><dd>260 GSM</dd></div>
+              <div><dt>Độ co rút sau giặt</dt><dd>&lt; 1.5%</dd></div>
+            </dl>
+          </article>
+
+          <article class="bento-card">
+            <span class="bento-label">03 / KỸ THUẬT RẬP VIỆT</span>
+            <h3>Phom Unisex cân đối vai &amp; chiều dài</h3>
+            <p>
+              Hệ thống size S – M – L – XL được hiệu chỉnh riêng theo chiều cao trung bình 1m55 – 1m85 tại Việt Nam, tôn dáng gọn gàng mà vẫn dễ cử động.
+            </p>
+          </article>
+
+          <article class="bento-card bento-wide bento-service">
+            <span class="bento-label">04 / CAM KẾT DỊCH VỤ</span>
+            <h3>30 ngày đổi size tận nhà — không cần lý do phức tạp</h3>
+            <div class="service-pillars">
+              <div class="pillar">
+                <strong>Kiểm tra trước khi trả</strong>
+                <p>Mở hộp kiểm tra đường may, màu vải rồi mới thanh toán COD.</p>
+              </div>
+              <div class="pillar">
+                <strong>Đổi hàng 2 chiều</strong>
+                <p>Shipper mang size mới đến đổi trực tiếp tại nhà trong 30 ngày.</p>
+              </div>
+              <div class="pillar">
+                <strong>Tư vấn size 1-1</strong>
+                <p>Nhắn chiều cao &amp; cân nặng qua Zalo, phản hồi trong 5 phút.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Store & Contact Section -->
+    <section id="store" class="store-section">
+      <div class="container">
+        <div class="store-layout">
+          <div class="store-card">
+            <p class="section-kicker">CỬA HÀNG FLAGSHIP</p>
+            <h2 class="section-title">Ghé thử đồ tại Quận 1</h2>
+            <p class="store-intro">
+              Không gian trưng bày tối giản, đầy đủ toàn bộ bảng size S–XL và đội ngũ stylist hỗ trợ phối đồ trực tiếp.
+            </p>
+
+            <ul class="store-details">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>Địa chỉ</strong>
+                  <span>128 Nguyễn Trãi, P. Bến Thành, Q.1, TP.HCM</span>
+                </div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <div>
+                  <strong>Giờ mở cửa</strong>
+                  <span>09:00 – 22:00 (Thứ 2 – Chủ Nhật)</span>
+                </div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <strong>Hotline / Zalo nhận đơn</strong>
+                  <span><a href="tel:0838939524">0838 939 524</a></span>
+                </div>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <div>
+                  <strong>Email &amp; Instagram</strong>
+                  <span><a href="mailto:hello@routinestudio.vn">hello@routinestudio.vn</a> • @routinestudio.vn</span>
+                </div>
+              </li>
+            </ul>
+
+            <div class="store-actions">
+              <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Nhắn Zalo tư vấn ngay
+              </a>
+              <a href="https://maps.google.com/?q=128+Nguyen+Trai+Ben+Thanh+Quan+1+TP+HCM" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                Xem bản đồ Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <p class="section-kicker">TƯ VẤN SIZE &amp; ĐẶT HÀNG</p>
+            <h3 class="contact-title">Gửi lời nhắn cho ROUTINE Studio</h3>
+            <p class="contact-desc">Cần tư vấn chiều cao/cân nặng, giữ size tại cửa hàng hoặc đặt đồng phục nhóm? Để lại thông tin dưới đây.</p>
+
+            <form id="contact-form" class="form-stack" novalidate>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="ct-name">Họ và tên <span class="req">*</span></label>
+                  <input id="ct-name" name="name" type="text" placeholder="Nguyễn Minh Anh" required autocomplete="name">
+                </div>
+                <div class="form-field">
+                  <label for="ct-phone">Số điện thoại / Zalo <span class="req">*</span></label>
+                  <input id="ct-phone" name="phone" type="tel" placeholder="0838 939 524" required autocomplete="tel">
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="ct-topic">Chủ đề cần hỗ trợ</label>
+                <select id="ct-topic" name="topic">
+                  <option value="Tư vấn chọn size">Tư vấn chọn size theo chiều cao/cân nặng</option>
+                  <option value="Giữ hàng tại cửa hàng Q.1">Giữ mẫu thử tại cửa hàng Q.1</option>
+                  <option value="Đổi size / Hỗ trợ đơn hàng">Đổi size / Hỗ trợ đơn hàng</option>
+                  <option value="Đặt số lượng lớn">Đặt đơn nhóm / doanh nghiệp</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="ct-message">Nội dung chi tiết</label>
+                <textarea id="ct-message" name="message" rows="3" placeholder="Ví dụ: Mình cao 1m72, nặng 65kg, muốn hỏi size Áo Sơ Mi Linen..."></textarea>
+              </div>
+
+              <button id="ct-submit-btn" type="submit" class="btn btn-primary btn-full">Gửi yêu cầu tư vấn</button>
+              <p id="ct-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="brand-logo" aria-label="ROUTINE Studio">
+            <svg class="brand-wordmark" width="166" height="28" viewBox="0 0 166 28" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ROUTINE STUDIO">
+              <rect x="0.75" y="4.75" width="18.5" height="18.5" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+              <path d="M5.5 14H14.5" stroke="#9E3B2E" stroke-width="1.5" stroke-linecap="square"/>
+              <path d="M10 9.5V18.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="square"/>
+              <text x="27" y="16" fill="currentColor" font-family="'Lora', Georgia, serif" font-size="14.5" font-weight="600" letter-spacing="2.4">ROUTINE</text>
+              <text x="115" y="15.5" fill="#6E6A63" font-family="'Be Vietnam Pro', sans-serif" font-size="8.5" font-weight="600" letter-spacing="2">STUDIO</text>
+            </svg>
+          </a>
+          <p class="footer-tagline">Essential Unisex Wear — Thiết kế tối giản, chất liệu tự nhiên bền vững cho tủ đồ thường ngày.</p>
+          <p class="footer-social">Instagram: <strong>@routinestudio.vn</strong></p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Khám phá</h4>
+          <ul>
+            <li><a href="#catalog">Tất cả sản phẩm</a></li>
+            <li><a href="#lookbook">Lookbook Thu Đông 2026</a></li>
+            <li><a href="#vouchers">Mã ưu đãi hiện có</a></li>
+            <li><a href="#about">Câu chuyện chất liệu</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chính sách</h4>
+          <ul>
+            <li>Freeship đơn hàng từ 499.000₫</li>
+            <li>Đổi size miễn phí trong 30 ngày</li>
+            <li>Kiểm tra hàng trước khi thanh toán</li>
+            <li>Thanh toán COD &amp; chuyển khoản VietQR</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Flagship Quận 1</h4>
+          <ul>
+            <li>128 Nguyễn Trãi, P. Bến Thành, Q.1, TP.HCM</li>
+            <li>09:00 – 22:00 (Thứ 2 – Chủ Nhật)</li>
+            <li><a href="tel:0838939524">Hotline: 0838 939 524</a></li>
+            <li><a href="mailto:hello@routinestudio.vn">hello@routinestudio.vn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 ROUTINE Studio. All rights reserved.</p>
+        <p>Thiết kế tối ưu cho trải nghiệm mua sắm tinh gọn.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Quick-View Modal -->
+  <div id="product-modal" class="modal-root" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-overlay" data-close-modal="product-modal"></div>
+    <div class="modal-dialog">
+      <button id="close-product-modal" type="button" class="modal-close" aria-label="Đóng chi tiết sản phẩm">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modal-img" src="assets/prod-01.jpg" alt="Chi tiết sản phẩm ROUTINE Studio" loading="lazy">
+          <span id="modal-status" class="product-badge badge-hot">Bán chạy</span>
+        </div>
+
+        <div class="modal-body">
+          <div class="modal-meta-top">
+            <span id="modal-category" class="modal-category">Áo thun</span>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <span id="modal-sku" class="modal-sku">RTN-01</span>
+            <span class="meta-dot" aria-hidden="true">•</span>
+            <span id="modal-rating" class="modal-rating">4.9 ★</span>
+          </div>
+
+          <h2 id="modal-title" class="modal-title">Áo Thun Heavyweight Boxy Cotton 260gsm</h2>
+
+          <div class="modal-price-row">
+            <span id="modal-price" class="modal-price">289.000₫</span>
+            <span id="modal-orig-price" class="modal-orig-price"></span>
+          </div>
+
+          <p id="modal-desc" class="modal-desc"></p>
+          <p id="modal-material" class="modal-material"></p>
+
+          <!-- Color Picker -->
+          <div class="variant-group">
+            <div class="variant-header">
+              <span class="variant-label">Màu sắc</span>
+            </div>
+            <div id="modal-colors" class="variant-options" role="radiogroup" aria-label="Chọn màu sắc"></div>
+          </div>
+
+          <!-- Size Picker -->
+          <div class="variant-group">
+            <div class="variant-header">
+              <span class="variant-label">Kích cỡ</span>
+              <button id="open-size-guide-btn" type="button" class="size-guide-toggle">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg>
+                Bảng hướng dẫn chọn size
+              </button>
+            </div>
+            <div id="modal-sizes" class="variant-options" role="radiogroup" aria-label="Chọn kích cỡ"></div>
+
+            <!-- Collapsible Size Guide Panel -->
+            <div id="size-guide-panel" class="size-guide-panel" hidden>
+              <p class="size-guide-note">Thông số tham khảo phom Unisex chuẩn vóc dáng Việt Nam (đơn vị: cm).</p>
+              <div class="table-scroll">
+                <table class="size-table">
+                  <thead>
+                    <tr>
+                      <th>Size</th>
+                      <th>Chiều cao</th>
+                      <th>Cân nặng</th>
+                      <th>Ngang ngực</th>
+                      <th>Dài áo</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td><strong>S</strong></td><td>1m55 – 1m65</td><td>48 – 58 kg</td><td>53 cm</td><td>67 cm</td></tr>
+                    <tr><td><strong>M</strong></td><td>1m65 – 1m73</td><td>58 – 68 kg</td><td>56 cm</td><td>70 cm</td></tr>
+                    <tr><td><strong>L</strong></td><td>1m73 – 1m80</td><td>68 – 78 kg</td><td>59 cm</td><td>73 cm</td></tr>
+                    <tr><td><strong>XL</strong></td><td>1m78 – 1m86</td><td>78 – 88 kg</td><td>62 cm</td><td>75 cm</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quantity + Primary Actions -->
+          <div class="modal-purchase-row">
+            <div class="qty-stepper" aria-label="Chọn số lượng">
+              <button id="modal-qty-minus" type="button" class="qty-btn" aria-label="Giảm số lượng">−</button>
+              <span id="modal-qty-value" class="qty-value">1</span>
+              <button id="modal-qty-plus" type="button" class="qty-btn" aria-label="Tăng số lượng">+</button>
+            </div>
+            <button id="modal-add-cart-btn" type="button" class="btn btn-primary modal-add-btn">Thêm vào giỏ hàng</button>
+          </div>
+
+          <div class="modal-secondary-actions">
+            <button id="modal-zalo-btn" type="button" class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Đặt nhanh qua Zalo
+            </button>
+            <button id="modal-wishlist-btn" type="button" class="btn btn-ghost" aria-label="Lưu vào yêu thích">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              <span>Yêu thích</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart & Checkout Slide-Over Drawer -->
+  <aside id="cart-drawer" class="drawer-root" role="dialog" aria-modal="true" aria-label="Giỏ hàng và thanh toán" hidden>
+    <div class="drawer-overlay" data-close-drawer="cart-drawer"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 class="drawer-title">Giỏ hàng</h2>
+        <button id="close-cart-btn" type="button" class="icon-btn" aria-label="Đóng giỏ hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Free Shipping Progress -->
+      <div class="freeship-bar">
+        <p id="freeship-text" class="freeship-text">Mua thêm 499.000₫ để được miễn phí vận chuyển</p>
+        <div class="progress-track" aria-hidden="true">
+          <div id="freeship-fill" class="progress-fill" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- Step 1: Cart View -->
+      <div id="cart-view" class="drawer-view">
+        <div class="drawer-scroll">
+          <div id="cart-items" class="cart-items"></div>
+          <div id="cart-empty" class="drawer-empty">
+            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            <h3>Giỏ hàng đang trống</h3>
+            <p>Khám phá các thiết kế Cotton 260gsm và Linen mới nhất từ ROUTINE Studio.</p>
+          </div>
+        </div>
+
+        <div class="drawer-footer">
+          <div class="voucher-apply-block">
+            <div class="voucher-input-row">
+              <input id="voucher-input" type="text" placeholder="Nhập mã ưu đãi (ROUTINE10, COMBO15...)" autocomplete="off" aria-label="Mã giảm giá">
+              <button id="apply-voucher-btn" type="button" class="btn btn-secondary btn-sm">Áp dụng</button>
+            </div>
+            <p id="voucher-feedback" class="voucher-feedback" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="summary-rows">
+            <div class="summary-row">
+              <span>Tạm tính</span>
+              <strong id="cart-subtotal">0₫</strong>
+            </div>
+            <div id="cart-discount-row" class="summary-row summary-discount" hidden>
+              <span>Giảm giá</span>
+              <strong id="cart-discount">-0₫</strong>
+            </div>
+            <div class="summary-row">
+              <span>Phí giao hàng</span>
+              <strong id="cart-shipping">30.000₫</strong>
+            </div>
+            <div class="summary-row summary-total">
+              <span>Tổng thanh toán</span>
+              <strong id="cart-total">0₫</strong>
+            </div>
+          </div>
+
+          <button id="proceed-checkout-btn" type="button" class="btn btn-primary btn-full">
+            Tiến hành đặt hàng
+          </button>
+        </div>
+      </div>
+
+      <!-- Step 2: Checkout View -->
+      <div id="checkout-view" class="drawer-view" hidden>
+        <div class="drawer-scroll">
+          <button id="back-to-cart-btn" type="button" class="back-link-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            Quay lại giỏ hàng
+          </button>
+
+          <div id="checkout-summary" class="checkout-summary"></div>
+
+          <form id="checkout-form" class="form-stack" novalidate>
+            <div class="form-field">
+              <label for="co-name">Họ và tên người nhận <span class="req">*</span></label>
+              <input id="co-name" name="customerName" type="text" placeholder="Trần Gia Bảo" required autocomplete="name">
+            </div>
+
+            <div class="form-field">
+              <label for="co-phone">Số điện thoại nhận hàng <span class="req">*</span></label>
+              <input id="co-phone" name="customerPhone" type="tel" placeholder="0838 939 524" required autocomplete="tel">
+            </div>
+
+            <div class="form-field">
+              <label for="co-address">Địa chỉ giao hàng <span class="req">*</span></label>
+              <input id="co-address" name="address" type="text" placeholder="Số nhà, đường, phường/xã, quận/huyện, tỉnh/TP" required autocomplete="street-address">
+            </div>
+
+            <div class="form-field">
+              <label for="co-note">Ghi chú (không bắt buộc)</label>
+              <textarea id="co-note" name="note" rows="2" placeholder="Giao giờ hành chính, gọi trước khi giao..."></textarea>
+            </div>
+
+            <fieldset class="payment-fieldset">
+              <legend>Phương thức thanh toán</legend>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="COD" checked>
+                <span class="payment-card">
+                  <strong>Thanh toán khi nhận hàng (COD)</strong>
+                  <span>Được kiểm tra sản phẩm trước khi thanh toán.</span>
+                </span>
+              </label>
+              <label class="payment-option">
+                <input type="radio" name="payment" value="VietQR">
+                <span class="payment-card">
+                  <strong>Chuyển khoản nhanh VietQR</strong>
+                  <span>Xác nhận đơn ưu tiên, gửi QR kèm mã đơn qua Zalo.</span>
+                </span>
+              </label>
+            </fieldset>
+
+            <div class="checkout-submit-group">
+              <button id="submit-order-btn" type="submit" class="btn btn-primary btn-full">
+                Xác nhận đặt hàng
+              </button>
+              <button id="submit-zalo-btn" type="button" class="btn btn-secondary btn-full">
+                Gửi đơn nhanh qua Zalo
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Step 3: Order Success View -->
+      <div id="order-success-view" class="drawer-view" hidden>
+        <div class="drawer-scroll order-success-inner">
+          <div class="success-mark" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <p class="section-kicker">ĐẶT HÀNG THÀNH CÔNG</p>
+          <h3 class="success-title">Cảm ơn bạn đã chọn ROUTINE Studio</h3>
+          <p class="success-code-label">Mã đơn hàng của bạn</p>
+          <strong id="receipt-code" class="receipt-code">#RTN-2612-0001</strong>
+
+          <div id="receipt-details" class="receipt-details"></div>
+
+          <div class="success-actions">
+            <button id="copy-receipt-btn" type="button" class="btn btn-secondary btn-full">
+              Sao chép thông tin đơn hàng
+            </button>
+            <a id="open-zalo-receipt-btn" href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+              Mở Zalo xác nhận đơn
+            </a>
+            <button id="continue-shopping-btn" type="button" class="btn btn-ghost btn-full">
+              Tiếp tục mua sắm
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Wishlist Slide-Over Drawer -->
+  <aside id="wishlist-drawer" class="drawer-root" role="dialog" aria-modal="true" aria-label="Danh sách sản phẩm yêu thích" hidden>
+    <div class="drawer-overlay" data-close-drawer="wishlist-drawer"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 class="drawer-title">Sản phẩm yêu thích</h2>
+        <button id="close-wishlist-btn" type="button" class="icon-btn" aria-label="Đóng danh sách yêu thích">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="drawer-scroll">
+        <div id="wishlist-items" class="wishlist-items"></div>
+        <div id="wishlist-empty" class="drawer-empty">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          <h3>Chưa có sản phẩm yêu thích</h3>
+          <p>Nhấn biểu tượng trái tim trên sản phẩm bạn ưng ý để lưu lại xem sau.</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Orders History Slide-Over Drawer -->
+  <aside id="orders-drawer" class="drawer-root" role="dialog" aria-modal="true" aria-label="Lịch sử đơn hàng" hidden>
+    <div class="drawer-overlay" data-close-drawer="orders-drawer"></div>
+    <div class="drawer-panel">
+      <div class="drawer-header">
+        <h2 class="drawer-title">Đơn hàng đã đặt</h2>
+        <button id="close-orders-btn" type="button" class="icon-btn" aria-label="Đóng lịch sử đơn hàng">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+      <div class="drawer-scroll">
+        <div id="orders-list" class="orders-list"></div>
+        <div id="orders-empty" class="drawer-empty">
+          <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          <h3>Bạn chưa có đơn hàng nào</h3>
+          <p>Đơn hàng đã đặt trên thiết bị này sẽ được lưu tự động để bạn tiện theo dõi.</p>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Mobile Bottom Navigation (< 768px) -->
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Điều hướng nhanh trên di động">
+    <button type="button" class="mobile-nav-item is-active" data-nav="home">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Trang chủ</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-nav="catalog">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg>
+      <span>Sản phẩm</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-nav="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="m20 20-3.8-3.8"/></svg>
+      <span>Tìm kiếm</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-nav="wishlist">
+      <span class="mobile-nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+        <span id="mobile-wishlist-badge" class="badge" hidden>0</span>
+      </span>
+      <span>Yêu thích</span>
+    </button>
+    <button type="button" class="mobile-nav-item" data-nav="cart">
+      <span class="mobile-nav-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span id="mobile-cart-badge" class="badge" hidden>0</span>
+      </span>
+      <span>Giỏ hàng</span>
+    </button>
+  </nav>
+
+  <!-- Floating Quick Contact Actions -->
+  <div id="floating-actions" class="floating-actions" aria-label="Liên hệ nhanh">
+    <a href="tel:0838939524" class="fab-btn fab-phone" aria-label="Gọi hotline 0838 939 524" title="Gọi 0838 939 524">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+    <a href="https://zalo.me/0838939524" target="_blank" rel="noopener noreferrer" class="fab-btn fab-zalo" aria-label="Chat Zalo ROUTINE Studio" title="Chat Zalo tư vấn">
+      <span class="fab-zalo-label">Zalo</span>
+    </a>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
